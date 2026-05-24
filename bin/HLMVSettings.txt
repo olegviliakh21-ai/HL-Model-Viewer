@@ -1,0 +1,40 @@
+commonSettings
+{
+	cvars
+	{
+		max_fps 500.00
+		r_lighting_g 255
+		r_wireframecolor_b 0
+		r_wireframecolor_g 0
+		r_wireframecolor_r 255
+		r_lighting_b 255
+		r_lighting_r 255
+	}
+}
+gameConfigs
+{
+}
+hlmvSettings
+{
+	//No active config
+	recentFiles
+	{
+		recentFile C:\Users\user\Desktop\Кермбит\v_knife.mdl
+		recentFile "C:\Program Files (x86)\Steam\steamapps\common\Half-Life\cstrike\models\v_ak47.mdl"
+		recentFile "C:\Program Files (x86)\Steam\steamapps\common\Half-Life\cstrike\models\v_usp.mdl"
+		recentFile "C:\Program Files (x86)\Steam\steamapps\common\Half-Life\cstrike\models\v_awp.mdl"
+	}
+	groundColor "216 216 175"
+	backgroundColor "63 127 127"
+	crosshairColor "0 255 0"
+	floorLength 100.000000
+	studiomdl "C:\Users\user\Desktop\HL Model Viewer\HL Model Viewer\HLMV_standalone\bin\studiomdl.exe"
+	mdldec "C:\Users\user\Desktop\HL Model Viewer\HL Model Viewer\HLMV_standalone\bin\mdldec.exe"
+	StudioMdlConfigs
+	{
+	}
+	MdlDecConfigs
+	{
+	}
+	defaultOutputFileDir ""
+}
